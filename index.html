@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Desk - Chamados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Sistema de Chamados - Help Desk</h1>
+    <p class="subtitle">Cadastro e acompanhamento simples de chamados</p>
+
+    <form id="chamadoForm" class="card">
+      <h2>Novo Chamado</h2>
+
+      <label for="cliente">Nome do cliente</label>
+      <input type="text" id="cliente" placeholder="Ex: João Silva" required>
+
+      <label for="titulo">Título do problema</label>
+      <input type="text" id="titulo" placeholder="Ex: Internet não funciona" required>
+
+      <label for="descricao">Descrição</label>
+      <textarea id="descricao" rows="4" placeholder="Descreva o problema" required></textarea>
+
+      <label for="prioridade">Prioridade</label>
+      <select id="prioridade" required>
+        <option value="">Selecione</option>
+        <option value="Baixa">Baixa</option>
+        <option value="Média">Média</option>
+        <option value="Alta">Alta</option>
+      </select>
+
+      <button type="submit">Cadastrar chamado</button>
+    </form>
+
+    <section class="card">
+      <h2>Lista de Chamados</h2>
+      <div id="listaChamados" class="lista-chamados">
+        <p class="vazio">Nenhum chamado cadastrado ainda.</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
